@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: sql-ltv-roas-funnel-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ltv_roas_funnel
+    ports:
+      - "15434:5432"
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ltv_roas_funnel"]
+      interval: 5s
+      timeout: 5s
+      retries: 10

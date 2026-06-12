@@ -1,0 +1,56 @@
+# Environment and credentials
+.env
+.env.local
+.env.production
+.env.*
+*.env
+
+# Database credentials and connection files
+*.pgpass
+.pgpass
+*.psql_history
+.psql_history
+pgpass
+connection_string.txt
+credentials.json
+
+# Large data exports and dumps
+results/*.csv
+results/*.tsv
+data/*.csv
+*.dump
+*.backup
+*.sql.gz
+*.tar.gz
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V8
+.Trashes
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Python (if any analysis scripts are added)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (if any tooling is added)
+node_modules/
